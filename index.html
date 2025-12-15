@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bestelzuil</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    body {
+      margin: 0;
+      background: #f5f5f5;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+
+    .kiosk {
+      width: 360px;
+      height: 640px;
+      background: white;
+      border-radius: 20px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    header {
+      text-align: center;
+    }
+
+    header h1 {
+      margin: 10px 0;
+    }
+
+    .content {
+      text-align: center;
+      margin-top: 40px;
+    }
+
+    .content p {
+      font-size: 18px;
+      margin-bottom: 30px;
+    }
+
+    .start-btn {
+      width: 100%;
+      padding: 20px;
+      font-size: 20px;
+      background: #007bff;
+      color: white;
+      border: none;
+      border-radius: 12px;
+      cursor: pointer;
+    }
+
+    .start-btn:hover {
+      background: #0056b3;
+    }
+
+    footer {
+      text-align: center;
+      font-size: 12px;
+      color: #777;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="kiosk">
+    <header>
+      <h1>Bestelzuil</h1>
+      <p>Welkom!</p>
+    </header>
+
+    <div class="content">
+      <p>Klik hieronder om uw bestelling te starten</p>
+      <button class="start-btn">Bestellen</button>
+    </div>
+
+    <footer>
+      Schoolproject – HTML/CSS
+    </footer>
+  </div>
+
+</body>
+</html>
